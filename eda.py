@@ -45,8 +45,8 @@ df.drop_duplicates(inplace=True,keep="first")
 
 import nltk
 import nltk.tokenize as t
-# nltk.download('punkt')
-# nltk.download('punkt_tab')
+nltk.download('punkt')
+nltk.download('punkt_tab')
 
 
 
@@ -85,7 +85,7 @@ def tfm(txt):
     #removing stop words 
     import string
     from nltk.corpus import stopwords
-    # nltk.download('stopwords')
+    nltk.download('stopwords')
 
     for i in txt:
         if i not in string.punctuation and i not in stopwords.words("english"):
@@ -165,10 +165,10 @@ print(confusion_matrix (y_test,bnb.predict(x_test)))
 
 
 
-import pickle
+# import pickle
 
-with open("fnc.pkl","wb") as f:
-    pickle.dump(tfm,f)
+# with open("fnc.pkl","wb") as f:
+    # pickle.dump(tfm,f)
 
 # with open("mod.pkl","wb") as f:
 #     pickle.dump(bnb,f)
